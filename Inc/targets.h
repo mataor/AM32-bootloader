@@ -58,7 +58,7 @@
 #ifdef ARK_G431_CAN
 #define FILE_NAME "ARK_G431_CAN"   // parser: MCU=G431, CAN build
 #define TARGET_TAG ARKG4           // -> AM32_G431_BOOTLOADER_ARKG4_CAN
-#define USE_PB4                    // bit-banged comms pin
+#define USE_PB5                   // bit-banged comms pin
 
 // FDCAN1 pins: RX PA11, TX PB9 (AF9)
 #define CAN_RX_PORT GPIOA
