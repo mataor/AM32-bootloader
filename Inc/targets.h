@@ -195,6 +195,11 @@
 
 // bxCAN pins are fixed at PA11/PA12 in the L431 bootloader CAN driver.
 
+#ifdef SUNNYSKY_G431_CAN
+#define FILE_NAME "SUNNYSKY_G431_CAN"
+#define TARGET_TAG SUNNYSKY
+#define USE_PB5
+
 // 24 MHz external HSE clock (same as VIMDRONES_NANO, see above).
 #define USE_HSE
 #undef  HSE_VALUE
